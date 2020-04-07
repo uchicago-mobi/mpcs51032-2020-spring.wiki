@@ -19,6 +19,7 @@ Resources and Links
   - https://cocoacasts.com/managing-view-controllers-with-container-view-controllers/
 
 * Speech Synthesis
+  - https://nshipster.com/avspeechsynthesizer/
   - https://developer.apple.com/documentation/avfoundation/avspeechsynthesizer
   - WWDC Video: https://developer.apple.com/videos/play/wwdc2018/236/
 

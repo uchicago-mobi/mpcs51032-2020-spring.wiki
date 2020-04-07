@@ -1,6 +1,6 @@
 Session Materials
 -----------------
-* Session [Repository](assets/mpcs51032-2018-spring-lecture-1.pdf)
+* Session Repository: https://github.com/uchicago-mobi/mpcs51032-2020-spring/tree/master/session1
 
 Session Topics and Links
 ------------------------
@@ -8,13 +8,26 @@ Session Topics and Links
     - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6e33b8ce-756f-444c-ae27-ab960134f784
 * Session 1b
     - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6e33b8ce-756f-444c-ae27-ab960134f784
-
 * Session 1c
+
 * Session 1d
 
 
 Resources and Links
 --------------------
+* View Controller Containment
+ - https://www.objc.io/issues/1-view-controllers/containment-view-controller/
+ - https://www.hackingwithswift.com/example-code/uikit/how-to-use-view-controller-containment
+ - https://www.swiftbysundell.com/basics/child-view-controllers/
+ - https://cocoacasts.com/managing-view-controllers-with-container-view-controllers/
+
+* Speech Synthesis
+ - https://developer.apple.com/documentation/avfoundation/avspeechsynthesizer
+ - WWDC Video: https://developer.apple.com/videos/play/wwdc2018/236/
+
+* TextKit
+ - [Text Kit Tutorial](http://www.raywenderlich.com/77092/text-kit-tutorial-swift)
+
 * Parental Gate
   - [Parental Gate explained by Apple](https://developer.apple.com/app-store/parental-gates/)
 

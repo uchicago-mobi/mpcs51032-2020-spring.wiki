@@ -1,5 +1,5 @@
-Session Materials
------------------
+Session Lecture Slides and Projects
+-----------------------------------
 * Session Repository: https://github.com/uchicago-mobi/mpcs51032-2020-spring/tree/master/session1
 
 Session Topics and Links
@@ -8,9 +8,6 @@ Session Topics and Links
     - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6e33b8ce-756f-444c-ae27-ab960134f784
 * Session 1b
     - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6e33b8ce-756f-444c-ae27-ab960134f784
-* Session 1c
-
-* Session 1d
 
 
 Resources and Links

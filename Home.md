@@ -1,8 +1,10 @@
+
 Slack
 -----
-Our Slack workspace for this quarter is [mpcs51032-2020-spring.slack.com](https://mpcs51032-2020-spring.slack.com).
+Slack is *the* canonical place for class communication. Our Slack workspace for this quarter is [mpcs51032-2020-spring.slack.com](https://mpcs51032-2020-spring.slack.com).
 
-Please use Slack to ask questions and share helpful resources. We will also use Slack to post announcements, including updates to the time and location of office hours.
+Please use Slack to ask questions and share helpful resources. We will also use Slack to post announcements, 
+including updates to the time and location of office hours.
 
 ### Guidelines
 * [Use threads](https://slack.com/help/articles/115000769927-Use-threads-to-organize-discussions-) to keep conversations organized.

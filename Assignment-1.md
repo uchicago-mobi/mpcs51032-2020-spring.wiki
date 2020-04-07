@@ -112,7 +112,7 @@ The application should compile with no errors or warnings and perform all descri
 
 Classroom Repository
 --------------------
-Github Classroom [repository]({{page.repositoy}}). Please work on a development branch and submit a pull request to `master` for final submission.
+Github Classroom [repository](https://classroom.github.com/a/OXnwvNin). Please work on a development branch and submit a pull request to `master` for final submission.
 
 Due Date
 --------

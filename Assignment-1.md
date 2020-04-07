@@ -36,7 +36,8 @@ Home Page
 > You use a `UINavigationController` to handle the navigation from the home screen to the Settings and Author scenes.  However, if you are using it to navigate to the book pages, you should hide the navigation bar so that it is not visible on the book pages.
 
 
-### About the Author Page ###
+About the Author Page
+---------------------
 
 * The **About the Author** page should be protected by a parental gate.  
 * See [parental Gate explained by Apple](https://developer.apple.com/app-store/parental-gates/).

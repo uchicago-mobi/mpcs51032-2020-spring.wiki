@@ -5,7 +5,7 @@ Session Materials
 Session Topics and Links
 ------------------------
 * Session 1a
-    - df
+    - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6e33b8ce-756f-444c-ae27-ab960134f784
 * Session 1b
 * Session 1c
 * Session 1d

@@ -6,6 +6,8 @@ Session Topics and Links
 ------------------------
 * Session 1a
     - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6e33b8ce-756f-444c-ae27-ab960134f784
+<iframe src="https://uchicago.hosted.panopto.com/Panopto/Pages/Embed.aspx?id=1dfe89d5-a1fc-4e29-b4ac-ab9600e4a7d5&autoplay=false&offerviewer=true&showtitle=true&showbrand=false&start=0&interactivity=all" width=720 height=405 style="border: 1px solid #464646;" allowfullscreen allow="autoplay"></iframe>
+
 * Session 1b
 * Session 1c
 * Session 1d

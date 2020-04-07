@@ -1,13 +1,3 @@
----
-layout: assignment
-assignment_number: 1
-title: Welcome to iOS Application Development
-assignment: true
-published: true
-repository: aaa
----
-
-
 What do John Travollta, Barack Obama, Shaquille O’Neil, Whoopi Goldberg, Glenn Beck, Jay Leno, Cheech Marin, Jerry Seinfeld, Sting, Queen Latifah, Jimmy Buffett, Madonna, Spike Lee, Jerry Garcia, Paul McCartney, Jamie Lee Curtis, Bob Dylan, The Dutchess of York and Steve Martin have in common?
 
 They’ve all written a children’s book...and so will you.
@@ -87,7 +77,7 @@ Story Pages
 * Each page should have pictures and text.
  - You must use `UIDynamics` for at least one on-screen element in your book.
  - You must use `UIGestureRecognizers` for at least one on-screen element in your book.
-  - You must use `UIViewPropertyAnimator` for at least one on-screen element in your book.
+ - You must use `UIViewPropertyAnimator` for at least one on-screen element in your book.
  - You should be able to tap to hear sound effects on at least one page.
 * Each page should have a button to return to home page.  This button should be on the page, not on a navigation bar.
 

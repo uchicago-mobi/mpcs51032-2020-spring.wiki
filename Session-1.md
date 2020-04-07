@@ -13,17 +13,17 @@ Session Topics and Links
 Resources and Links
 --------------------
 * View Controller Containment
- - https://www.objc.io/issues/1-view-controllers/containment-view-controller/
- - https://www.hackingwithswift.com/example-code/uikit/how-to-use-view-controller-containment
- - https://www.swiftbysundell.com/basics/child-view-controllers/
- - https://cocoacasts.com/managing-view-controllers-with-container-view-controllers/
+  - https://www.objc.io/issues/1-view-controllers/containment-view-controller/
+  - https://www.hackingwithswift.com/example-code/uikit/how-to-use-view-controller-containment
+  - https://www.swiftbysundell.com/basics/child-view-controllers/
+  - https://cocoacasts.com/managing-view-controllers-with-container-view-controllers/
 
 * Speech Synthesis
- - https://developer.apple.com/documentation/avfoundation/avspeechsynthesizer
- - WWDC Video: https://developer.apple.com/videos/play/wwdc2018/236/
+  - https://developer.apple.com/documentation/avfoundation/avspeechsynthesizer
+  - WWDC Video: https://developer.apple.com/videos/play/wwdc2018/236/
 
 * TextKit
- - [Text Kit Tutorial](http://www.raywenderlich.com/77092/text-kit-tutorial-swift)
+  - [Text Kit Tutorial](http://www.raywenderlich.com/77092/text-kit-tutorial-swift)
 
 * Parental Gate
   - [Parental Gate explained by Apple](https://developer.apple.com/app-store/parental-gates/)
@@ -31,10 +31,10 @@ Resources and Links
 * App Previews for the [App Store](https://developer.apple.com/app-store/app-previews/)
 
 * Being Lazy in Swift
-  - [Apple Docs](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/Properties.html#//apple_ref/doc/uid/TP40014097-CH14-ID254)
-  - [Lazy Initialization](http://mikebuss.com/2014/06/22/lazy-initialization-swift/)
-  - [How to do proper Lazy Loading in Swift — Swift Programming — Medium](https://medium.com/swift-programming/how-to-do-proper-lazy-loading-in-swift-b8bc57dbc7b9#.c5mos05j7)
-  - [Swift: How To Be Lazy](https://www.natashatherobot.com/swift-lazy/)
+   - [Apple Docs](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/Properties.html#//apple_ref/doc/uid/TP40014097-CH14-ID254)
+   - [Lazy Initialization](http://mikebuss.com/2014/06/22/lazy-initialization-swift/)
+   - [How to do proper Lazy Loading in Swift — Swift Programming — Medium](https://medium.com/swift-programming/how-to-do-proper-lazy-loading-in-swift-b8bc57dbc7b9#.c5mos05j7)
+   - [Swift: How To Be Lazy](https://www.natashatherobot.com/swift-lazy/)
 
 * Error Handling
-  - [Error Handling in Swift 2.0 by Big Nerd Ranch](https://www.bignerdranch.com/blog/error-handling-in-swift-2/)
+   - [Error Handling in Swift 2.0 by Big Nerd Ranch](https://www.bignerdranch.com/blog/error-handling-in-swift-2/)

@@ -1,3 +1,13 @@
+---
+layout: assignment
+assignment_number: 1
+title: Welcome to iOS Application Development
+assignment: true
+published: true
+repository: aaa
+---
+
+
 What do John Travollta, Barack Obama, Shaquille O’Neil, Whoopi Goldberg, Glenn Beck, Jay Leno, Cheech Marin, Jerry Seinfeld, Sting, Queen Latifah, Jimmy Buffett, Madonna, Spike Lee, Jerry Garcia, Paul McCartney, Jamie Lee Curtis, Bob Dylan, The Dutchess of York and Steve Martin have in common?
 
 They’ve all written a children’s book...and so will you.
@@ -5,23 +15,30 @@ They’ve all written a children’s book...and so will you.
 ![](http://ecx.images-amazon.com/images/I/51DHQ1GVBPL.jpg)
 
 
-### Overall Requirements ###
+Overall Requirements
+--------------------
 In this assignment, you will create an interactive children’s book that is constructed using `UIPageViewController` in Swift.  You will have to write a hilarious, heartwarming and/or educational tale of at least 6 pages.  Feel free to add additional pages if your story demands it.  
 
-- “Home Page” that represents the beginning of the book
-- “Settings Page” for “Read to Me” options
-  - View controller written in Objective-C
+* “Home Page” that represents the beginning of the book
+
+* “Settings Page” for “Read to Me” options
+	- View controller written in Objective-C
+
 * “About the Author” page protected by Parental Gate.
   - Parental gate will use custom drawing for  validation
   - Use an external `.nib` file for this `UIViewController`.
+
 * Each book page should have a "Tap-to-play" button.  When tapped, the read-to-me function should start.
-  - - Automatically play on each page (if option is selected in settings)
-- Store user preferences for read-to-me functionality.
+  - Automatically play on each page (if option is selected in settings)
+
+* Store user preferences for "read-to-me" functionality.
   * If enabled, the pages should automatically read when the page is loaded.
-- Store currently reading page so that book opens to the correct page when the application comes to the foreground.
+
+* Store currently reading page so that book opens to the correct page when the application comes to the foreground.
 
 
-### Home Page ###
+Home Page
+---------
 * The **Home** page is the launch point for the book. This page should have the name of the book and the author's name.
 * Include a button to navigate to the the **Settings** page.
 * Include a button to navigate to the **About the Author** page.
@@ -51,9 +68,8 @@ This requires gating when linking out of the app or engaging in commerce such as
 
 > hen you add a file, make sure to check to create an nib file for the `UIViewController` subclass.  You will have to programmatically navigate to this view controller from the **Home** screen."
 
-
-
-### Settings Page ###
+Settings Page
+-------------
 * The **Settings** page should hold the following **Read to Me** options:
  - Automatically play on each page
  - Tap-to-play
@@ -62,9 +78,8 @@ This requires gating when linking out of the app or engaging in commerce such as
 * The entire `ViewController` should be implemented in **Objective-C**
 
 
-
-
-### Story Pages ###
+Story Pages
+-----------
 * You can choose to use either gesture or buttons (or both) to advance the pages.
 * Every story content page must implement:
  - “Read to Me” functionality on each page (triggered by a button or automatically based on preferences)
@@ -78,13 +93,16 @@ This requires gating when linking out of the app or engaging in commerce such as
 
 
 
-### Additional Functionality ###
+Additional Functionality
+------------------------
 - Create a bookmark by storing the current page in `NSUserDefaults`. When the apps
 is relaunched, you should be taken to the current page. Pay attention to the different multi-tasking states to achieve the correct effect.  This will be tested.
 - The story must be more entertaining than “Shaq and Beanstalk”.
 - You must create an [App Preview](https://developer.apple.com/app-store/app-previews/)
 
-### Application Design ###
+
+Application Design
+----------------------
 * You can reuse the same view controller for different pages or use completely unique view controllers for each page.  The implementation details are up to you.
 * Observe best practices using MVC pattern.
 * Create a singleton for your sound effects.
@@ -96,9 +114,15 @@ is relaunched, you should be taken to the current page. Pay attention to the dif
 * Use camel case (e.g. mySoundEffect, imagePath) to declare variable names.
 
 
-### Grading ###
+Grading
+-------
 The application should compile with no errors or warnings and perform all described behaviors. If the app does not compile you will receive a 0.  Feel free to explore additional enhancements to improve the appearance or functionality of the application.
 
 
-### Due Date ####
-Assignment 1 is due **April 16, 2018 at 5:29pm.** Use the assignment repo in GitHub to submit your assignment.  Everyone will have the opportunity to show off their book in class, if they choose.
+Classroom Repository
+--------------------
+Github Classroom [repository]({{page.repositoy}}). Please work on a development branch and submit a pull request to `master` for final submission.
+
+Due Date
+--------
+Assignment 1 is due **April 21, 2020 at 5:29pm.** Use the assignment repo in GitHub to submit your assignment.  Everyone will have the opportunity to show off their book in class (if they choose).

@@ -8,6 +8,8 @@ Session Topics and Links
     - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6e33b8ce-756f-444c-ae27-ab960134f784
 * Session 1b
     - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6e33b8ce-756f-444c-ae27-ab960134f784
+* Sessino 1e
+    - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=54cd915a-c4d1-4f36-8658-ab9800ce8826
 
 
 Resources and Links

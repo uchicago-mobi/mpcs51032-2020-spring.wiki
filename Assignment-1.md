@@ -7,7 +7,7 @@ They’ve all written a children’s book...and so will you.
 
 Overall Requirements
 --------------------
-In this assignment, you will create an interactive children’s book that is constructed using `UIPageViewController` in Swift.  You will have to write a hilarious, heartwarming and/or educational tale of at least 6 pages.  Feel free to add additional pages if your story demands it.  
+In this assignment, you will create an interactive children’s book that is constructed using `UIPageViewController` in Swift.  The application should be iPad only and only use the landscape orientation. You will have to write a hilarious, heartwarming and/or educational tale of at least 6 pages.  Feel free to add additional pages if your story demands it.  
 
 * “Home Page” that represents the beginning of the book
 

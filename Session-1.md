@@ -21,7 +21,7 @@ Session Topics and Links
     - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=54cd915a-c4d1-4f36-8658-ab9800ce8826
 * Session 1f
     - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session1/mpcs51032-2020-spring-lecture-1f.pdf
-    - Video: 
+    - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=84177f01-bdd4-4a3e-a7db-ab99012083eb
 
 Resources and Links
 --------------------

@@ -39,7 +39,7 @@ Resources and Links
 ## UIViewPropertyAnimator
  - [iOS 10 Day by Day - UIViewPropertyAnimator s](https://www.shinobicontrols.com/blog/ios-10-day-by-day-day-4-uiviewpropertyanimator)
  - [Interactive animations with UIViewPropertyAnimator – Daniel Larsson – Medium](https://medium.com/@daniel_larsson/interactive-animations-with-uiviewpropertyanimator-284580951c62)
- - [Save the Dot](https://github.com/JakeLin/SaveTheDot)
+ - [Save the Dot](https://github.com/JakeLin/SaveTheDot) - A fun game using only UIDynamics
  - [iOS 11 by Matt Neuberg](https://books.google.com/books?id=KTxCDwAAQBAJ&pg=PA223&lpg=PA223&dq=as+nscopying+dynamics&source=bl&ots=b8gI0pi8_1&sig=-_BppkBYkQ4gbNQ_IQISV9q22o0&hl=en&sa=X&ved=0ahUKEwijr4qvvazaAhUB64MKHaLKA94Q6AEIXzAH#v=onepage&q=as%20nscopying%20dynamics&f=false)
 
 ## Parental Gate

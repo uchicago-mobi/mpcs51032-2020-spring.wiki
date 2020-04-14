@@ -1,6 +1,6 @@
 Session Lecture Slides and Projects
 -----------------------------------
-* Session Repository: https://github.com/uchicago-mobi/mpcs51032-2020-spring/tree/master/session1
+* Session Repository: https://github.com/uchicago-mobi/mpcs51032-2020-spring/tree/master/session2
 
 Session Topics and Links
 ------------------------

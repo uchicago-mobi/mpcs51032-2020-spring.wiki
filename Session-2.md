@@ -47,11 +47,8 @@ Resources and Links
 
 * App Previews for the [App Store](https://developer.apple.com/app-store/app-previews/)
 
-### Drawing App
+## Drawing App
   - [Make a Drawing App](https://www.raywenderlich.com/87899/make-simple-drawing-app-uikit-swift)
 
-
-* Parental Gate
-  - [Parental Gate explained by Apple](https://developer.apple.com/app-store/parental-gates/)
-
-* App Previews for the [App Store](https://developer.apple.com/app-store/app-previews/)
+## App Previews
+ - [App Previews for the App Store](https://developer.apple.com/app-store/app-previews/)

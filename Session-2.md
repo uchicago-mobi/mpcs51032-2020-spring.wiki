@@ -45,8 +45,6 @@ Resources and Links
 ## Parental Gate
   - [Parental Gate explained by Apple](https://developer.apple.com/app-store/parental-gates/)
 
-* App Previews for the [App Store](https://developer.apple.com/app-store/app-previews/)
-
 ## Drawing App
   - [Make a Drawing App](https://www.raywenderlich.com/87899/make-simple-drawing-app-uikit-swift)
 

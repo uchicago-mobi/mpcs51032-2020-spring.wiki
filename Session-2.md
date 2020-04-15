@@ -4,13 +4,13 @@ Session Lecture Slides and Projects
 
 Session Topics and Links
 ------------------------
-* Session 2a - Objective-C Zoom
+* Session 2 - Objective-C Zoom
     - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session-2/mpcs51032-2020-spring-lecture-2a.pdf
-    - Video: 
+    - Video:
 
 * Session 2b - Objective-C Custom Class and Swift
     - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session-2/mpcs51032-2020-spring-lecture-2b.pdf
-    - Video: 
+    - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=fc878fb8-c5e3-44e4-997a-ab9e011fc679
 
 * Session 2c - UIKit Dynamics
     - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session-2/mpcs51032-2020-spring-lecture-2c.pdf
@@ -23,7 +23,6 @@ Session Topics and Links
 * Session 2e - Parental Gate and Circles
     - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session-2/mpcs51032-2020-spring-lecture-2e.pdf
     - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c81a9c57-325b-4d24-a394-ab9d0156ef09
-
 
 * Session 2f - App Previews
     - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session-2/mpcs51032-2020-spring-lecture-2f.pdf

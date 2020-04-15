@@ -43,6 +43,19 @@ Resources and Links
 * [Dynamic Binding](https://webcache.googleusercontent.com/search?q=cache:N_oAq5NYOHwJ:https://developer.apple.com/library/content/documentation/General/Conceptual/DevPedia-CocoaCore/DynamicBinding.html+&cd=1&hl=en&ct=clnk&gl=us&client=safari)
 * [Nil, null, nil by NSHipster](http://nshipster.com/nil/)
 
+## UIKitDynamics
+Getting Started with UIKit Dynamics
+	https://developer.apple.com/videos/play/wwdc2013/206/
+
+Advanced Techniques with UIKit Dynamics
+	https://developer.apple.com/videos/play/wwdc2013/221/
+
+Advances in UIKit Animations and Transitions
+	https://developer.apple.com/videos/play/wwdc2016/216
+
+What's New in UIKit Dynamics and Visual Effects
+	https://developer.apple.com/videos/play/wwdc2015/229
+
 ## UIViewPropertyAnimator
  - [iOS 10 Day by Day - UIViewPropertyAnimator s](https://www.shinobicontrols.com/blog/ios-10-day-by-day-day-4-uiviewpropertyanimator)
  - [Interactive animations with UIViewPropertyAnimator – Daniel Larsson – Medium](https://medium.com/@daniel_larsson/interactive-animations-with-uiviewpropertyanimator-284580951c62)

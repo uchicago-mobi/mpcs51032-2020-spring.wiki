@@ -4,24 +4,32 @@ Session Lecture Slides and Projects
 
 Session Topics and Links
 ------------------------
-* Session 1a
-    - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session1/mpcs51032-2020-spring-lecture-1a.pdf
-    - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6e33b8ce-756f-444c-ae27-ab960134f784
-* Session 1b
-    - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session1/mpcs51032-2020-spring-lecture-1b.pdf
-    - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6e33b8ce-756f-444c-ae27-ab960134f784
-* Session 1c 
-    - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session1/mpcs51032-2020-spring-lecture-1c.pdf
-    - Video: There is no video. This is the assignment write-up.
-* Session 1d
-    - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session1/mpcs51032-2020-spring-lecture-1d.pdf
-    - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=dbba28da-0c34-4e9f-8927-ab99010f6c54
-* Session 1e
-    - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session1/mpcs51032-2020-spring-lecture-1e.pdf
-    - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=54cd915a-c4d1-4f36-8658-ab9800ce8826
-* Session 1f
-    - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session1/mpcs51032-2020-spring-lecture-1f.pdf
-    - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=84177f01-bdd4-4a3e-a7db-ab99012083eb
+* Session 2a - Objective-C Zoom
+    - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session-2/mpcs51032-2020-spring-lecture-2a.pdf
+    - Video: 
+
+* Session 2b - Objective-C Custom Class and Swift
+    - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session-2/mpcs51032-2020-spring-lecture-2b.pdf
+    - Video: 
+
+* Session 2c - UIKit Dynamics
+    - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session-2/mpcs51032-2020-spring-lecture-2c.pdf
+    - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8d25099e-cc3e-4edc-a10b-ab9d0156f0e8
+
+* Session 2d - View Property Animators
+    - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session-2/mpcs51032-2020-spring-lecture-2c.pdf
+    - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c81a9c57-325b-4d24-a394-ab9d0156ef09
+
+* Session 2e - Parental Gate and Circles
+    - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session-2/mpcs51032-2020-spring-lecture-2e.pdf
+    - Video: https://uchicago.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c81a9c57-325b-4d24-a394-ab9d0156ef09
+
+
+* Session 2f - App Previews
+    - Slides: https://github.com/uchicago-mobi/mpcs51032-2020-spring/blob/master/session-2/mpcs51032-2020-spring-lecture-2f.pdf
+    - Video: n/a
+
+
 
 Resources and Links
 --------------------

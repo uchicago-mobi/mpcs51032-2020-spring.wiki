@@ -1,14 +1,3 @@
-
-
-
----
-layout:  session
-session_number: 3
-title:   Cloudy With a Chance of Errors
-session: true
-classpath: MPCS51033-2017/2017-Spring
----
-
 Resources
 =========
 * WWDC 2019 Videos

@@ -41,8 +41,13 @@ Resources
 
 Specific for this Assignment
 -------------------------
-* Images
-    - [Working with Images in CloudKit](https://blog.frozenfirestudios.com/working-with-images-in-cloudkit-1e3579c67558)
+* Pick an image from the photo album
+  - https://developer.apple.com/documentation/uikit/uiimagepickercontroller 
+  - https://www.hackingwithswift.com/read/10/4/importing-photos-with-uiimagepickercontroller
+  - https://www.weheartswift.com/get-images-camera-photo-library/
+
+* Images   
+  - [Working with Images in CloudKit](https://blog.frozenfirestudios.com/working-with-images-in-cloudkit-1e3579c67558)
 
 * Sync
     * [CloudKit Synching References](https://www.malhal.com/2017/01/05/cloudkit-syncing-references/)

@@ -1,5 +1,5 @@
 > There were significant improvements made to Core Data and watchOS6 in iOS 13.  If you are consulting online
-> resources, make sure that they are current.  The biggest changes were to the Core Data stack and to background modes on watchOS.
+> resources, make sure that they are current.
 
 Core Data
 ---------

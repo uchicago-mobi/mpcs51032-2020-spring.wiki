@@ -32,6 +32,10 @@ Apple Watch
   * [App Programming Guide for watchOS: Developing for Apple Watch](https://developer.apple.com/library/watchos/documentation/General/Conceptual/WatchKitProgrammingGuide/index.html#//apple_ref/doc/uid/TP40014969-CH8-SW1)
   - [Apple Watch Human Interface Guidelines](https://developer.apple.com/library/prerelease/ios/documentation/UserExperience/Conceptual/WatchHumanInterfaceGuidelines/Notifications.html#//apple_ref/doc/uid/TP40014992-CH20-SW1)
 
+* WWDC 2019
+- https://developer.apple.com/documentation/watchkit/building_watchos_app_interfaces_with_swiftui
+- Building Independent Watch Apps: https://developer.apple.com/videos/play/wwdc2019/208
+
 * Apple Watch Videos from WWDC 2015 (most of this information is outdated). I list them here for reference only.
     - https://developer.apple.com/videos/play/wwdc2015/105/
     - https://developer.apple.com/videos/play/wwdc2015/207/
@@ -65,6 +69,9 @@ Apple Watch
   - [iOS 10: Creating Custom Notification Interfaces](https://code.tutsplus.com/tutorials/ios-10-creating-custom-notification-interfaces--cms-27251)
   - [iOS 10: Creating Custom Notification Interfaces](https://code.tutsplus.com/tutorials/ios-10-creating-custom-notification-interfaces--cms-27251#)
 
+
+* SwiftUI
+- Building Your First App: https://developer.apple.com/videos/play/wwdc2019/204
 
 Assignment
 ----------

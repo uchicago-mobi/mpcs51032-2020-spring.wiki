@@ -74,9 +74,11 @@ The new key technologies we will be using this week are Core Data and watchOS...
 
 In the meantime, please complete the following tutorials so that you are comfortable with working with `CoreData` and simple `watchOS` functionality.  _Note that there are some additional features to implement that I am asking you to implement._
 
+## Tutorial 1
 * [Getting Started with Core Data Tutorial](https://www.raywenderlich.com/173972/getting-started-with-core-data-tutorial-2).  The first video of the video series is available free [here](https://videos.raywenderlich.com/courses/98-beginning-core-data/lessons/1)
   - In addition to the tutorial, add a `UISearchController` that provides live searching of the data store.  See the slides and playground for examples.
 
+## Tutorial 2
 * Follow this tutorial series on developing a watchOS Application. Please note that you do build a companion iOS app, but you will notice that it doesn't do anything. This is the pre watchOS 6 style of building applications, however, it is the most popular way of delivering iOS application today, so it is important to learn. It also uses `WatchKit` for the UI, where as we will focus on using SwiftUI for our application.
 
   * [watchOS 4 Tutorial Part 1: Getting Started](https://www.raywenderlich.com/170177/watchos-4-tutorial-part-1-getting-started)
@@ -84,8 +86,9 @@ In the meantime, please complete the following tutorials so that you are comfort
   * [watchOS 4 Tutorial Part 3: Animation](https://www.raywenderlich.com/170203/watchos-4-tutorial-part-3-animation)
   - In addition, add weather alert information on the details on the home screen that indicates if there is an active weather alert for the airport. Use a symbol (image or emjoi) to indicate if there is an alert active or not. Use the API provided by the National Weather Service (https://www.weather.gov/documentation/services-web-api). Use `URLSession` to download the alert data.
 
+## Tutorial 3
 * Finally, please follow Apple's Landmarks Tutorial (https://developer.apple.com/tutorials/swiftui/tutorials). This tutorial highlights all the best features of developing for Apple's platforms by making a cross platform (iOS, Watch and Mac) application. We will use many of the features implemented to make our Quiz application next week.
 
 
 ### Due Date ####
-Assignment 3 is due **May 7, 2018 at 5:29pm.** Use the assignment repo to submit your assignment.  
+Please complete all three tutorials by May 12, 2020 at 5:29pm. Use the assignment repos to submit your assignments.

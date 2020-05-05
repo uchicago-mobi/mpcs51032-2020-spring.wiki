@@ -68,19 +68,24 @@ Apple Watch
 
 Assignment
 ----------
-Assignment 4 will have two parts.  The overall goal of this application will be to build a fitness watch app that stores data using Core Data.  The app will keep track of users activity, share the activity with the `HealthKit` framework (so they get credit in their activity rings), and to display the data on their companion iOS app.
+Assignment 3 is split in two parts to first allow us to learn about and implement some new frameworks during this week and then apply everything we've done to build a new application next week. The application we eventually will be building is a cross-platform Quiz application.
 
-The biggest challenge in working with Apple Watch is to manage communication between the watch and phone.  We will focus on that in next week's class.  In the meantime, please complete the following tutorials so that you are comfortable with working with CoreData and simple watchOS functionality.  Note that there are some additional features to implement.
+The new key technologies we will be using this week are Core Data and watchOS...but we will be using many of the frameworks we have used in previous applications (including SwiftUI). The biggest challenge in working with Apple Watch is to manage data on the device, whether you are sharing data with a companion iOS application, using `CloudKit` or making network calls directly with `URLSession`.  We will focus on these in next weeks class.  
+
+In the meantime, please complete the following tutorials so that you are comfortable with working with `CoreData` and simple `watchOS` functionality.  _Note that there are some additional features to implement that I am asking you to implement._
 
 * [Getting Started with Core Data Tutorial](https://www.raywenderlich.com/173972/getting-started-with-core-data-tutorial-2).  The first video of the video series is available free [here](https://videos.raywenderlich.com/courses/98-beginning-core-data/lessons/1)
   - In addition to the tutorial, add a `UISearchController` that provides live searching of the data store.  See the slides and playground for examples.
 
-* Follow this Tutorial Series
-  *  [watchOS 4 Tutorial Part 1: Getting Started](https://www.raywenderlich.com/170177/watchos-4-tutorial-part-1-getting-started)
+* Follow this tutorial series on developing a watchOS Application. Please note that you do build a companion iOS app, but you will notice that it doesn't do anything. This is the pre watchOS 6 style of building applications, however, it is the most popular way of delivering iOS application today, so it is important to learn. It also uses `WatchKit` for the UI, where as we will focus on using SwiftUI for our application.
+
+  * [watchOS 4 Tutorial Part 1: Getting Started](https://www.raywenderlich.com/170177/watchos-4-tutorial-part-1-getting-started)
   * [watchOS 4 Tutorial Part 2: Tables](https://www.raywenderlich.com/170193/watchos-4-tutorial-part-2-tables)
   * [watchOS 4 Tutorial Part 3: Animation](https://www.raywenderlich.com/170203/watchos-4-tutorial-part-3-animation)
-  - In addition, add a weather information on the details on the home screen that shows the current temperature and a symbol (image or emjoi) indicating the weather for the destination location.  Reuse your code from the Dark Sky Api to get this information.  Make the API call using `NSURLSession`
-  ![](assets/index-f2aec1d1.png)
+  - In addition, add weather alert information on the details on the home screen that indicates if there is an active weather alert for the airport. Use a symbol (image or emjoi) to indicate if there is an alert active or not. Use the API provided by the National Weather Service (https://www.weather.gov/documentation/services-web-api). Use `URLSession` to download the alert data.
+
+* Finally, please follow Apple's Landmarks Tutorial (https://developer.apple.com/tutorials/swiftui/tutorials). This tutorial highlights all the best features of developing for Apple's platforms by making a cross platform (iOS, Watch and Mac) application. We will use many of the features implemented to make our Quiz application next week.
+
 
 ### Due Date ####
 Assignment 3 is due **May 7, 2018 at 5:29pm.** Use the assignment repo to submit your assignment.  
